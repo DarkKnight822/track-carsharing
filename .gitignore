@@ -1,0 +1,27 @@
+# Java
+*.class
+*.jar
+*.log
+out/
+bin/
+target/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Базы данных
+*.db
+*.sqlite
+*.sqlite3
+
+# Среды разработки (VS Code, PyCharm)
+.vscode/
+.idea/
+*.iml
+
+# Системные файлы ОС
+.DS_Store
+Thumbs.db
